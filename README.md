@@ -9,7 +9,7 @@ From the repository root run `python -m http.server 8000 --bind 127.0.0.1` and o
 ## Contact evidence
 
 - [Instagram profile](https://www.instagram.com/kicksports.lb/)
-- [Phone](tel:78754534) from [public evidence](https://www.instagram.com/kicksports.lb/). Retail phone only.
+- [Phone](tel:+96178754534) from [public evidence](https://www.instagram.com/kicksports.lb/). Retail phone only.
 - The contact page, footer and bag share the same destinations. No message or call was sent.
 
 ## Files
